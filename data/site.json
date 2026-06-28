@@ -1,0 +1,70 @@
+{
+  "admin_password": "admin123",
+  "company": {
+    "name": "Inversiones Basare S.a. Inc",
+    "registration": "P08000005532",
+    "address": "1450 Ala Moana Blvd, Honolulu, HI 96814",
+    "email": "info.inversionesbasare@gmail.com",
+    "phone": "+1 (808) 000-0000"
+  },
+  "hero": {
+    "eyebrow": "Global food, paper, and essential goods trading",
+    "title": "Reliable wholesale supply for agriculture, food, and daily essentials.",
+    "subtitle": "Inversiones Basare S.a. Inc connects buyers with dependable commodity products, frozen foods, oils, paper, diapers, nuts, milk powder, rice, and beverages.",
+    "primaryButton": "View products",
+    "secondaryButton": "Contact us"
+  },
+  "about": {
+    "title": "Your trusted sourcing partner",
+    "body": "We support distributors, retailers, and institutional buyers with a broad catalog of high-demand products. Our focus is clear communication, dependable fulfillment, and long-term business relationships."
+  },
+  "categories": [
+    {
+      "name": "Grains & Agriculture",
+      "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=900&q=80",
+      "products": [
+        "Yellow and white corn",
+        "Soybeans",
+        "Soybeans meal",
+        "Rice"
+      ]
+    },
+    {
+      "name": "Frozen Proteins",
+      "image": "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=900&q=80",
+      "products": [
+        "Meat and poultry: Frozen chicken and cuts",
+        "Frozen pork meat and cuts",
+        "Frozen beef cuts",
+        "Frozen fish and seafood (Salmon, Tuna, Mackerel Fish, Catfish, Cuttlefish, etc)"
+      ]
+    },
+    {
+      "name": "Oils, Sugar & Dairy",
+      "image": "https://images.unsplash.com/photo-1621939514649-280e2ee25f60?auto=format&fit=crop&w=900&q=80",
+      "products": [
+        "Refined white sugar",
+        "Refined sunflower oil",
+        "Canola oil",
+        "Corn oil",
+        "Soybeans oil",
+        "Milk Powder"
+      ]
+    },
+    {
+      "name": "Consumer Goods",
+      "image": "https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=900&q=80",
+      "products": [
+        "Energy drinks (Red Bull, Monster, etc)",
+        "A4 copy paper",
+        "Disposable Baby Diapers",
+        "Dry Nuts (Cashew, Almonds And Walnuts)"
+      ]
+    }
+  ],
+  "hours": [
+    "Monday - Friday: 9:00am - 6:00pm",
+    "Saturday: By appointment",
+    "Sunday: Closed"
+  ]
+}
